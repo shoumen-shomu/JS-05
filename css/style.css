@@ -1,0 +1,76 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(to bottom right, #ffffff, #f3f0ff);
+}
+#reviewPart {
+  text-align: center;
+}
+#reviewPart h2 {
+  padding: 50px 0;
+  color: #4e4feb;
+  text-transform: uppercase;
+}
+#reviewInput {
+  padding: 20px;
+  border: 2px solid rgb(197, 175, 175);
+  border-radius: 10px;
+  outline: none;
+}
+#reviewInput::placeholder {
+  font-size: 15px;
+  color: rgb(197, 175, 175);
+}
+#submitBtn {
+  display: block;
+  margin: 0 auto;
+  border: 1px solid #ccc;
+  font-size: 15px;
+  background: linear-gradient(to right, #6c63ff, #4e4feb);
+  padding: 12px 20px;
+  border-radius: 8px;
+  color: bisque;
+  cursor: pointer;
+  margin-top: 10px;
+}
+#deletePart {
+  text-align: center;
+  padding: 100px 0;
+}
+.deleteHeadng {
+  padding: 20px 0;
+  color: #4e4feb;
+  text-transform: uppercase;
+}
+#deleteText {
+  margin: 20px 0;
+  color: #5a5a5a;
+  text-transform: uppercase;
+}
+#deleteInput {
+  padding: 20px;
+  border: 2px solid rgb(197, 175, 175);
+  border-radius: 10px;
+  outline: none;
+  width: 300px;
+}
+#deleteInput::placeholder {
+  font-size: 15px;
+  color: rgb(197, 175, 175);
+}
+#deleteBtn {
+  display: block;
+  margin: 0 auto;
+  border: 1px solid #ccc;
+  font-size: 15px;
+  padding: 12px 20px;
+  border-radius: 8px;
+  color: bisque;
+  cursor: pointer;
+  margin-top: 10px;
+  background: linear-gradient(to right, #6c63ff, #4e4feb);
+}
